@@ -86,6 +86,20 @@ export default function Contact() {
     document.head.appendChild(script)
   }, [contactPath])
 
+  useEffect(() => {
+    function handleCalendlyEvent(e: MessageEvent) {
+      if (e.data.event && e.data.event === 'calendly.event_scheduled') {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'generate_lead', {
+            lead_type: 'calendly_booking'
+          });
+        }
+      }
+    }
+    window.addEventListener('message', handleCalendlyEvent);
+    return () => window.removeEventListener('message', handleCalendlyEvent);
+  }, [])
+
   function update(e: ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }))
   }
