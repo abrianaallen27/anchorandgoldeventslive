@@ -114,6 +114,11 @@ export default function Contact() {
       const data = await res.json() as { success: boolean }
       if (!data.success) throw new Error('send failed')
       setStatus('success')
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'generate_lead', {
+          lead_type: 'contact_form'
+        });
+      }
     } catch {
       setStatus('error')
     }
