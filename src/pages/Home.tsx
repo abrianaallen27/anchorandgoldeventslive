@@ -23,7 +23,7 @@ function Hero() {
           Book a Consultation <ArrowRight />
         </Link>
         <p className="flex items-center gap-2 mt-7 font-jost text-[11px] text-plum/50">
-          <PinIcon /> Serving Omaha, Nebraska and surrounding areas
+          <PinIcon /> Serving Minneapolis, Minnesota and surrounding areas
         </p>
       </div>
 
@@ -418,7 +418,7 @@ function PinIcon() {
 export default function Home() {
   return (
     <>
-      <Helmet><title>Anchor &amp; Gold Events Co. | Event Planning in Omaha, Nebraska</title></Helmet>
+      <Helmet><title>Anchor &amp; Gold Events Co. | Event Planning in Minneapolis, Minnesota</title></Helmet>
       <Hero />
       <EventsBuiltFor />
       <SectionDivider />

@@ -140,7 +140,7 @@ export default function Contact() {
 
   return (
     <main className="bg-blush">
-      <Helmet><title>Contact | Anchor &amp; Gold Events Co.</title></Helmet>
+      <Helmet><title>Contact | Anchor &amp; Gold Events Co. | Minneapolis, Minnesota</title></Helmet>
       {/* Header — full bleed, photo left */}
       <section className="bg-plum" aria-label="Contact header">
         <div className="flex flex-col md:flex-row items-stretch">

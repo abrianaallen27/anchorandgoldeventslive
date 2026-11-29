@@ -1,6 +1,9 @@
+import { Helmet } from 'react-helmet-async'
+
 export default function Blog() {
   return (
     <main className="bg-blush min-h-[70vh] flex items-center">
+      <Helmet><title>Blog | Anchor &amp; Gold Events Co. | Minneapolis, Minnesota</title></Helmet>
       <section className="w-full py-24 px-6 text-center">
         <h1 className="font-cinzel text-xs tracking-cinzel uppercase text-plum mb-2">Blog</h1>
         <span className="block mx-auto mt-2 mb-8 w-10 border-t border-rose-gold" aria-hidden="true" />

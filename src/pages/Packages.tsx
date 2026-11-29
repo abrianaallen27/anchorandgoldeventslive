@@ -48,8 +48,8 @@ const packages = [
     price: 'Starting at $5,500',
     featured: true,
     description: 'This is the full experience — start to finish, vision to execution. I guide the concept, build the plan, manage every vendor and moving part, and lead your event day with the same level of care and accountability I bring to every detail. Whether you want a true collaborative partner or someone to simply take the reins, I adjust to your style and hold everything to a standard that speaks for itself.',
-    included: '40–50 hours of service covering complete planning from first conversation through post-event wrap-up, vendor sourcing and management, budget tracking, timeline and logistics development, and full event day leadership. Based on a standard event up to 150 guests, single venue, Omaha metro.',
-    moves: 'Guest count over 150 · Multiple events within the engagement · Production or design intensity · Extended planning timeline · Travel outside the Omaha metro',
+    included: '40–50 hours of service covering complete planning from first conversation through post-event wrap-up, vendor sourcing and management, budget tracking, timeline and logistics development, and full event day leadership. Based on a standard event up to 150 guests, single venue, Minneapolis metro.',
+    moves: 'Guest count over 150 · Multiple events within the engagement · Production or design intensity · Extended planning timeline · Travel outside the Minneapolis metro',
     ctaParam: 'The Gold Standard (Full-Service Planning)',
   },
 ]
@@ -135,7 +135,7 @@ function Strip({ src, side }: { src: string; side: 'left' | 'right' }) {
 export default function Packages() {
   return (
     <main className="bg-blush">
-      <Helmet><title>Packages &amp; Pricing | Anchor &amp; Gold Events Co.</title></Helmet>
+      <Helmet><title>Packages &amp; Pricing | Anchor &amp; Gold Events Co. | Minneapolis, Minnesota</title></Helmet>
 
       {/* Header */}
       <section className="bg-plum py-8 md:py-12 px-4 md:px-6 text-center">
@@ -181,7 +181,7 @@ export default function Packages() {
             {[
               {
                 title: 'Travel & Away Events',
-                body: "Anchor & Gold is based in Omaha, Nebraska and proudly serves the greater metro area. For events outside the Omaha metro — including clients whose celebration takes them to another city, state, or country — travel, accommodation, and any additional coordination costs are quoted individually based on location and event scope. This is discussed during your initial consultation so there are never any surprises.",
+                body: "Anchor & Gold is based in Minneapolis, Minnesota and proudly serves the greater metro area. For events outside the Minneapolis metro — including clients whose celebration takes them to another city, state, or country — travel, accommodation, and any additional coordination costs are quoted individually based on location and event scope. This is discussed during your initial consultation so there are never any surprises.",
               },
               {
                 title: 'Transparency Is Part of the Standard',

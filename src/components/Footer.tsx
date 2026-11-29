@@ -40,7 +40,7 @@ export default function Footer() {
               Anchored Vision.<br className="md:hidden" /> Gold Standard.
             </p>
             <p className="font-jost text-[12px] text-blush/50 leading-relaxed text-center md:max-w-[200px]">
-              Full-service event planning in Omaha, Nebraska.
+              Full-service event planning in Minneapolis, Minnesota.
             </p>
           </div>
 
@@ -87,7 +87,7 @@ export default function Footer() {
         {/* Divider */}
         <div className="border-t border-blush/10 mt-6 pt-4 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="font-jost text-[10px] text-blush/30">
-            © {new Date().getFullYear()} Anchor &amp; Gold Events Co. LLC · Omaha, Nebraska
+            © {new Date().getFullYear()} Anchor &amp; Gold Events Co. LLC · Minneapolis, Minnesota
           </p>
           <p className="font-jost text-[10px] text-blush/20">
             Privacy Policy &nbsp;·&nbsp; Terms of Use

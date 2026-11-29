@@ -53,7 +53,7 @@ import { Helmet } from 'react-helmet-async'
 export default function Inspiration() {
   return (
     <main className="bg-blush">
-      <Helmet><title>Event Inspiration | Anchor &amp; Gold Events Co.</title></Helmet>
+      <Helmet><title>Event Inspiration | Anchor &amp; Gold Events Co. | Minneapolis, Minnesota</title></Helmet>
 
       {/* Page header */}
       <section className="bg-blush py-[60px] px-6">
